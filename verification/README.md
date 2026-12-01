@@ -18,3 +18,7 @@ The default sweep covers data dimensions 2 through 12 and every allowed rank. Fo
 | Nonmaximally entangled pure resource | For ranks 2 through 5, form the partial-transpose matrix and the teleportation Kraus operators directly. Compare the observed SWAP means with those predicted by the partial-transpose trace norm. |
 
 The binary support sweep checks finitely many directions. The analytic all-outcome proof covers arbitrary POVM outcome sets. The noisy computation tests the PPT benchmark and the stated teleportation protocol. It gives no upper bound specifically adapted to noisy LOCC.
+
+## Prediction under drift
+
+The [three-specimen application](../science/drift-prediction.md) uses the ideal qutrit experiment as its one-specimen benchmark. The [partner proof and verification guide](https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/blob/main/science/assisted_qutrit_prediction.md) records the three-specimen checks, the certified hybrid enclosure, and the all-deadline score calculation.

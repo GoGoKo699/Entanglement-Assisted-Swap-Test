@@ -373,6 +373,6 @@ John Watrous’s *The Theory of Quantum Information* supplies the common backgro
 
 **Dependencies and role.** M12–M29. Synthesize the scientific contribution and its scope.
 
-**Connection.** The experiment’s simple classical output is sufficient because the limits on the complete competing measurements control its erasure simulation.
+**Connection.** The experiment’s simple classical output is sufficient because the limits on the complete competing measurements control its erasure simulation. For the [prediction application](../science/drift-prediction.md), work out why two past specimens call for a sector measurement on Alice’s memories before she compresses a qubit for teleportation.
 
 **Sources.** [Ideal measurement](../science/ideal-measurement.md), [Converse](../science/converse.md), [Estimation](../science/estimation.md), [Noisy resource](../science/noisy-resource.md).
