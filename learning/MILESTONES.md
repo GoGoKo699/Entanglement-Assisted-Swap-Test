@@ -205,7 +205,7 @@ John Watrous’s *The Theory of Quantum Information* supplies the common backgro
 
 **Dependencies and role.** M03 and M13–M15. Find the full conditional law of the circuit.
 
-**Connection.** The erasure itself is informative because it is more likely on antisymmetric than symmetric input when $`k<d`$.
+**Connection.** The erasure itself is informative because it is more likely on antisymmetric than symmetric input when $`k\lt d`$.
 
 **Sources.** [Ideal measurement](../science/ideal-measurement.md), [worked example](WATROUS_BRIDGE.md#work-through-two-compressed-qutrits).
 

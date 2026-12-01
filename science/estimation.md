@@ -30,7 +30,7 @@ p_-(f)&=\frac{(k-1)(1-f)}{2(d-1)},\\
 p_{?}(f)&=\frac{(d-k)(d-f)}{d^2-1}.
 \end{aligned}
 ```
-Drop any identically zero outcome. For $`0<f<1`$, the Fisher information is
+Drop any identically zero outcome. For $`0\lt f\lt 1`$, the Fisher information is
 ```math
 I(f)=\sum_j\frac{p_j'(f)^2}{p_j(f)}
 =\frac{k-f}{(1-f^2)(d-f)}.
@@ -46,7 +46,7 @@ For an unbiased deterministic score, $`\sum_jp_j'(f)x_j=1`$ and $`\sum_jp_j'(f)=
 ```
 The bound extends to the endpoints by continuity.
 
-For $`1<k<d`$, choose $`t`$ to maximize $`V`$. The maximizing point lies in $`(0,1)`$ since $`V'(0)=(d-k)/k^2>0`$ and $`V(1)=0`$. The information $`I`$ is strictly convex as a positive sum of reciprocals of affine functions, so this point is unique. It is the root in $`(0,1)`$ of
+For $`1\lt k\lt d`$, choose $`t`$ to maximize $`V`$. The maximizing point lies in $`(0,1)`$ since $`V'(0)=(d-k)/k^2\gt 0`$ and $`V(1)=0`$. The information $`I`$ is strictly convex as a positive sum of reciprocals of affine functions, so this point is unique. It is the root in $`(0,1)`$ of
 ```math
 d-k-2dk\,t+(3k+d)t^2-2t^3=0.
 ```

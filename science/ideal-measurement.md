@@ -1,6 +1,6 @@
 # A compressed SWAP measurement for every rank
 
-Let indices run modulo $`d`$. For each $`j`$, let $`W_j`$ contain the coordinate states $`|j\rangle,\ldots,|j+k-1\rangle`$ and let $`P_j`$ project onto it. Every coordinate belongs to exactly $`k`$ windows, so $`\sum_j P_j=kI`$. Alice’s instrument has Kraus operators $`K_j=V_jP_j/\sqrt{k}`$, where $`V_j|j+t\rangle=|t\rangle`$ for $`0\le t<k`$. The effect of outcome $`j`$ is $`P_j/k`$ and the instrument is complete.
+Let indices run modulo $`d`$. For each $`j`$, let $`W_j`$ contain the coordinate states $`|j\rangle,\ldots,|j+k-1\rangle`$ and let $`P_j`$ project onto it. Every coordinate belongs to exactly $`k`$ windows, so $`\sum_j P_j=kI`$. Alice’s instrument has Kraus operators $`K_j=V_jP_j/\sqrt{k}`$, where $`V_j|j+t\rangle=|t\rangle`$ for $`0\le t\lt k`$. The effect of outcome $`j`$ is $`P_j/k`$ and the instrument is complete.
 
 Alice sends $`j`$. Bob’s binary projection is $`P_j,I-P_j`$. On a match Bob uses $`V_j`$ to express his register in the same coordinates as Alice. Alice communicates her two teleportation dits, consuming one $`\Phi_k`$ pair. Bob applies the teleportation correction and measures the two compressed registers in the symmetric and antisymmetric subspaces. The operations on the two labs can be ordered so that Alice’s messages are all one-way. If Bob returns a single match bit, teleportation can be deferred until a match.
 

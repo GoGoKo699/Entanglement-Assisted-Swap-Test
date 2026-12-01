@@ -33,20 +33,20 @@ a_-=\frac{k-c}{2(d-1)}.
 ```
 Indeed the match probabilities are $`(k+1)/(d+1)`$ and $`(k-1)/(d-1)`$, and the normalized sector states are $`(I\pm S_k)/(k(k\pm1))`$. The three records, symmetric, antisymmetric and mismatch, have weighted differences $`(1+c)/2,(1-c)/2,0`$, respectively. Consequently, if $`c=c_\eta\ge1`$, the measurement attains the bound for the weighted-prior decision problem, including when $`d=k`$.
 
-When $`d>k`$, declare a mismatch symmetric with probability
+When $`d\gt k`$, declare a mismatch symmetric with probability
 ```math
 r=\frac{d(d-k-1)+c}{2d(d-k)}.
 ```
-The inequality $`1\le c\le k`$ ensures $`0\le r\le1`$. This makes the two total symmetric-report probabilities sum to one, and the weighted difference remains $`(1+c)/2`$. The resulting binary outcome has symmetric-report probability $`(1+cf/d)/2`$. Scores $`\pm d/c`$ are exactly unbiased, with the smallest possible symmetric range even under PPT. The mismatch correction requires $`d>k`$. At $`d=k`$, the full-rank noisy examples below still attain the weighted-prior optimum. The optimal one-way LOCC score range in that regime is a separate question.
+The inequality $`1\le c\le k`$ ensures $`0\le r\le1`$. This makes the two total symmetric-report probabilities sum to one, and the weighted difference remains $`(1+c)/2`$. The resulting binary outcome has symmetric-report probability $`(1+cf/d)/2`$. Scores $`\pm d/c`$ are exactly unbiased, with the smallest possible symmetric range even under PPT. The mismatch correction requires $`d\gt k`$. At $`d=k`$, the full-rank noisy examples below still attain the weighted-prior optimum. The optimal one-way LOCC score range in that regime is a separate question.
 
 The condition $`c=c_\eta`$ holds in the following cases.
 
-- For a pure resource of Schmidt rank $`k`$, write it in aligned Schmidt bases with weights $`\lambda_i`$. Its maximally entangled fidelity is $`(\sum_i\sqrt{\lambda_i})^2/k`$. The partial transpose has eigenvalues $`\lambda_i`$ and $`\pm\sqrt{\lambda_i\lambda_j}`$ for each unordered pair $`i<j`$. Thus $`c_\eta=(\sum_i\sqrt{\lambda_i})^2`$.
-- For the isotropic state $`\eta_F=F\Phi_k+(1-F)(I-\Phi_k)/(k^2-1)`$ with $`F\ge1/k`$, the two partial-transpose eigenvalues are $`(1+kF)/(k(k+1))`$ and $`(1-kF)/(k(k-1))`$ on the symmetric and antisymmetric resource sectors. Their multiplicities give $`c_{\eta_F}=kF`$. For $`F<1/k`$, the trace norm is one and the rank-one circuit, ignoring the resource, attains the same scalar bounds.
+- For a pure resource of Schmidt rank $`k`$, write it in aligned Schmidt bases with weights $`\lambda_i`$. Its maximally entangled fidelity is $`(\sum_i\sqrt{\lambda_i})^2/k`$. The partial transpose has eigenvalues $`\lambda_i`$ and $`\pm\sqrt{\lambda_i\lambda_j}`$ for each unordered pair $`i\lt j`$. Thus $`c_\eta=(\sum_i\sqrt{\lambda_i})^2`$.
+- For the isotropic state $`\eta_F=F\Phi_k+(1-F)(I-\Phi_k)/(k^2-1)`$ with $`F\ge1/k`$, the two partial-transpose eigenvalues are $`(1+kF)/(k(k+1))`$ and $`(1-kF)/(k(k-1))`$ on the symmetric and antisymmetric resource sectors. Their multiplicities give $`c_{\eta_F}=kF`$. For $`F\lt 1/k`$, the trace norm is one and the rank-one circuit, ignoring the resource, attains the same scalar bounds.
 
 ## A full-rank resource separates one-way LOCC from PPT
 
-Suppose $`2\le k\le d`$ and $`1/k<F<1`$. A symmetric announcement must have zero probability on the antisymmetric Werner endpoint. Maximize its probability on the symmetric endpoint. In this task the exact PPT success is $`(1+kF)/(d+1)`$, and the exact one-way LOCC success is $`2/(d+1)`$. One-way communication may run in either direction.
+Suppose $`2\le k\le d`$ and $`1/k\lt F\lt 1`$. A symmetric announcement must have zero probability on the antisymmetric Werner endpoint. Maximize its probability on the symmetric endpoint. In this task the exact PPT success is $`(1+kF)/(d+1)`$, and the exact one-way LOCC success is $`2/(d+1)`$. One-way communication may run in either direction.
 
 For the PPT bound, take any full-rank $`\eta`$. Its positivity implies $`C_-=0`$ in the twirled accepting effect $`P_+\otimes C_++P_-\otimes C_-`$, since $`\mathrm{Tr}(\eta C_-)=0`$ and $`C_-\ge0`$. The accepting effect and its complement are both PPT. Their blocks on the data line $`\Phi_d`$ give
 ```math

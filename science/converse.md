@@ -30,7 +30,7 @@ The inequality follows by taking the positive and negative parts of the Hermitia
 
 ## An explicit classical channel
 
-Suppose first that $`1\le k<d`$. The compressed measurement’s inconclusive outcome has positive probability on both inputs. Assign that outcome to $`j`$ with probability $`r_j`$, choosing a distribution subject to
+Suppose first that $`1\le k\lt d`$. The compressed measurement’s inconclusive outcome has positive probability on both inputs. Assign that outcome to $`j`$ with probability $`r_j`$, choosing a distribution subject to
 
 ```math
 0\le r_j\le
