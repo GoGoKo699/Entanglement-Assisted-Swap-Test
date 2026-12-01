@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
-      CAPTURE_REVISION: 53728759687b4f4f66e6f709610d15715e523a0d
+      CAPTURE_REVISION: 8d50d9e8499389118e350fec799b867da88d02a3
       FULL_CAPTURE: 'true'
     steps:
       - name: Check out the reviewed validation helpers
@@ -71,6 +71,7 @@ jobs:
               exit "$status"
             fi
             resume=(--resume-from "$output")
+            sleep 6
           done
           exit "$status"
       - name: Retain the reports and actual page captures
