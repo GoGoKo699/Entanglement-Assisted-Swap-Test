@@ -7,7 +7,7 @@ Suppose the one-pair [model](model.md) supplies a known resource state $`\eta`$ 
 Use the [PPT converse](converse.md) to define $`H_j`$ from the partial transpose of the assisted measurement. If $`\alpha_j,\beta_j`$ are the two endpoint probabilities, then
 ```math
 A_j=\frac{(d+1)\alpha_j-(d-1)\beta_j}{2}
-=\operatorname{Tr}(H_j\eta^\Gamma),
+=\mathrm{Tr}(H_j\eta^\Gamma),
 \qquad
 \sum_j|A_j|\le c_\eta.
 ```
@@ -17,13 +17,13 @@ For the Werner endpoint discrimination problem with priors $`(d+1)/(2d)`$ on the
 
 ## Attaining the bound through teleportation
 
-Use the [same-window measurement](ideal-measurement.md) with window dimension $`k`$, where $`2\le k\le d`$. Conditional on a match, teleport the compressed register using $`\eta`$, and test the resulting pair for symmetry. Allow local changes of basis on the resource before the protocol starts. If $`\Lambda`$ is the induced teleportation channel and $`F_e`$ its entanglement fidelity on the maximally mixed state, set $`c=kF_e`$. For standard teleportation $`F_e=\operatorname{Tr}(\Phi_k\eta)`$, since the generalized Bell-basis probabilities are the weights of the generalized Pauli errors, including the identity. [Bowen and Bose, 2001](https://doi.org/10.1103/PhysRevLett.87.267901)
+Use the [same-window measurement](ideal-measurement.md) with window dimension $`k`$, where $`2\le k\le d`$. Conditional on a match, teleport the compressed register using $`\eta`$, and test the resulting pair for symmetry. Allow local changes of basis on the resource before the protocol starts. If $`\Lambda`$ is the induced teleportation channel and $`F_e`$ its entanglement fidelity on the maximally mixed state, set $`c=kF_e`$. For standard teleportation $`F_e=\mathrm{Tr}(\Phi_k\eta)`$, since the generalized Bell-basis probabilities are the weights of the generalized Pauli errors, including the identity. [Bowen and Bose, 2001](https://doi.org/10.1103/PhysRevLett.87.267901)
 
 Conditional on matching, either data endpoint restricts to the corresponding normalized SWAP sector in dimension $`k`$. Denote the SWAP in that dimension by $`S_k`$. The two trace identities used in the local test are
 ```math
 \begin{aligned}
-\operatorname{Tr}\big[S_k(\Lambda\otimes\mathrm{id})(I)\big]&=k,\\
-\operatorname{Tr}\big[S_k(\Lambda\otimes\mathrm{id})(S_k)\big]&=k^2 F_e.
+\mathrm{Tr}\big[S_k(\Lambda\otimes\mathrm{id})(I)\big]&=k,\\
+\mathrm{Tr}\big[S_k(\Lambda\otimes\mathrm{id})(S_k)\big]&=k^2 F_e.
 \end{aligned}
 ```
 The first follows from trace preservation and the SWAP trace identity. The second follows by expanding $`S_k=\sum_{i,j}|i\rangle\langle j|\otimes|j\rangle\langle i|`$. The resulting two endpoint probabilities for a reported symmetric test, including the chance of a match, are
@@ -48,7 +48,7 @@ The condition $`c=c_\eta`$ holds in the following cases.
 
 Suppose $`2\le k\le d`$ and $`1/k<F<1`$. A symmetric announcement must have zero probability on the antisymmetric Werner endpoint. Maximize its probability on the symmetric endpoint. In this task the exact PPT success is $`(1+kF)/(d+1)`$, and the exact one-way LOCC success is $`2/(d+1)`$. One-way communication may run in either direction.
 
-For the PPT bound, take any full-rank $`\eta`$. Its positivity implies $`C_-=0`$ in the twirled accepting effect $`P_+\otimes C_++P_-\otimes C_-`$, since $`\operatorname{Tr}(\eta C_-)=0`$ and $`C_-\ge0`$. The accepting effect and its complement are both PPT. Their blocks on the data line $`\Phi_d`$ give
+For the PPT bound, take any full-rank $`\eta`$. Its positivity implies $`C_-=0`$ in the twirled accepting effect $`P_+\otimes C_++P_-\otimes C_-`$, since $`\mathrm{Tr}(\eta C_-)=0`$ and $`C_-\ge0`$. The accepting effect and its complement are both PPT. Their blocks on the data line $`\Phi_d`$ give
 ```math
 0\le C_+^\Gamma\le\frac{2I}{d+1}.
 ```
@@ -61,7 +61,7 @@ To check the restriction this imposes, expand $`|a\rangle=\sum_u|a_u\rangle|u\ra
 The symmetric endpoint assigns probability $`2/[d(d+1)]`$ to $`|ww\rangle\langle ww|`$. Thus the branch contributes at most
 ```math
 \frac{2\lambda_a}{d(d+1)}
-\operatorname{Tr}\big(\eta_{A'}|u_a\rangle\langle u_a|\big).
+\mathrm{Tr}\big(\eta_{A'}|u_a\rangle\langle u_a|\big).
 ```
 The weighted sum of Alice's accepting rank-one effects is bounded by identity, and its trace against $`I_A\otimes\eta_{A'}`$ is at most $`d`$. Thus the total success over accepting branches is at most $`2/(d+1)`$. The rank-one windows attain this probability without using $`\eta`$. Refinements or classical randomness with continuous labels satisfy the same positive-integral argument.
 

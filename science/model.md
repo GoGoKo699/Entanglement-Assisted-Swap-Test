@@ -4,7 +4,7 @@ Alice and Bob each receive one register with Hilbert space $`\mathbb C^d`$, wher
 
 ```math
 P_\pm=\frac{I\pm S_d}{2},
-\qquad D_\pm=\operatorname{Tr}P_\pm=\frac{d(d\pm1)}2,
+\qquad D_\pm=\mathrm{Tr}P_\pm=\frac{d(d\pm1)}2,
 \qquad \rho_\pm=P_\pm/D_\pm.
 ```
 
@@ -20,6 +20,6 @@ Two experiments on the Werner family can be compared operationally. If a fixed c
 
 ## Independent product states
 
-For $`\rho\otimes\sigma`$, the target is the Hilbert–Schmidt overlap $`f=\operatorname{Tr}(\rho\sigma)\in[0,1]`$. Applying a common random unitary to both registers converts the pair to the Werner mixture with weights $`(1+f)/2`$ and $`(1-f)/2`$ after averaging. The mean SWAP value is $`f`$ before and after this twirl. The unitary can be Haar random or drawn from an exact unitary 2-design. Discard its label to realize the induced three-outcome experiment. Every $`f\in[0,1]`$ is realizable by pure inputs.
+For $`\rho\otimes\sigma`$, the target is the Hilbert–Schmidt overlap $`f=\mathrm{Tr}(\rho\sigma)\in[0,1]`$. Applying a common random unitary to both registers converts the pair to the Werner mixture with weights $`(1+f)/2`$ and $`(1-f)/2`$ after averaging. The mean SWAP value is $`f`$ before and after this twirl. The unitary can be Haar random or drawn from an exact unitary 2-design. Discard its label to realize the induced three-outcome experiment. Every $`f\in[0,1]`$ is realizable by pure inputs.
 
 The [estimation result](estimation.md) minimizes the worst-case variance over all product pairs among estimators exactly unbiased on every pair. The covariance argument also applies to randomized protocols with arbitrary local computations. It gives a single-pair statement.

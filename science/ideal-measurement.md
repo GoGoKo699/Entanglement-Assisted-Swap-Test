@@ -11,7 +11,7 @@ Matched projections commute with SWAP. On an input in sector $`s`$ they therefor
 ```math
 \begin{aligned}
 q_s
-&=\operatorname{Tr}\left[\rho_s\sum_{j=0}^{d-1}\frac{P_j\otimes P_j}{k}\right]
+&=\mathrm{Tr}\left[\rho_s\sum_{j=0}^{d-1}\frac{P_j\otimes P_j}{k}\right]
 =\frac{d}{k}\frac{k(k+s)/2}{d(d+s)/2}
 =\frac{k+s}{d+s}.
 \end{aligned}

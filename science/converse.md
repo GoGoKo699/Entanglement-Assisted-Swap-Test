@@ -5,9 +5,9 @@ For an arbitrary assisted PPT POVM with a fixed shared resource $`\eta`$, write 
 ```math
 E_j=P_+\otimes X_{j,+}+P_-\otimes X_{j,-},
 \quad
-\alpha_j=\operatorname{Tr}(X_{j,+}\eta),
+\alpha_j=\mathrm{Tr}(X_{j,+}\eta),
 \quad
-\beta_j=\operatorname{Tr}(X_{j,-}\eta).
+\beta_j=\mathrm{Tr}(X_{j,-}\eta).
 ```
 
 Let $`\Gamma`$ denote the transpose on Bob’s share, on the data and auxiliary registers as applicable. Transposing Bob’s data gives $`S_d^\Gamma=d\Phi_d`$. Restrict $`E_j^\Gamma`$ to the normalized maximally entangled vector on the data. The resulting operators on the resource are
@@ -21,7 +21,7 @@ They form a POVM because $`E_j^\Gamma`$ is positive and the original effects sum
 
 ```math
 A_j:=\frac{(d+1)\alpha_j-(d-1)\beta_j}{2}
-    =\operatorname{Tr}(H_j\eta^\Gamma),
+    =\mathrm{Tr}(H_j\eta^\Gamma),
 \qquad
 \sum_j|A_j|\le \|\eta^\Gamma\|_1.
 ```

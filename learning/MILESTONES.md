@@ -31,7 +31,7 @@ John Watrous’s *The Theory of Quantum Information* supplies the common backgro
 
 **Question.** Why does exchanging the data registers reveal overlap?
 
-**Understanding target.** Compute $`\operatorname{Tr}[S_d(\rho\otimes\sigma)]=\operatorname{Tr}(\rho\sigma)`$ by expanding SWAP in matrix units. Relate the eigenvalue of an involution to a signed measurement outcome.
+**Understanding target.** Compute $`\mathrm{Tr}[S_d(\rho\otimes\sigma)]=\mathrm{Tr}(\rho\sigma)`$ by expanding SWAP in matrix units. Relate the eigenvalue of an involution to a signed measurement outcome.
 
 **Dependencies and role.** M01. Introduce the global observable.
 
@@ -285,7 +285,7 @@ John Watrous’s *The Theory of Quantum Information* supplies the common backgro
 
 **Question.** How can the same quantum protocol estimate overlap for unknown product inputs?
 
-**Understanding target.** Express the Werner sector weights of a twirled product pair in terms of $`f=\operatorname{Tr}(\rho\sigma)`$. Explain why a common twirl keeps the overlap and why averaging a procedure cannot increase its worst-case loss.
+**Understanding target.** Express the Werner sector weights of a twirled product pair in terms of $`f=\mathrm{Tr}(\rho\sigma)`$. Explain why a common twirl keeps the overlap and why averaging a procedure cannot increase its worst-case loss.
 
 **Dependencies and role.** M02, M06, M11 and M22. Transfer the frontier to an estimation model.
 

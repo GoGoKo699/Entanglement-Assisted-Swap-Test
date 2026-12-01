@@ -1,6 +1,6 @@
 # One-pair overlap estimation
 
-Alice and Bob each receive one unknown density operator, $`\rho`$ and $`\sigma`$, with local dimension $`d\ge2`$. They share a maximally entangled pair of Schmidt rank $`1\le k\le d`$. Let $`f=\operatorname{Tr}(\rho\sigma)\in[0,1]`$. An exactly unbiased estimator must have expectation $`f`$ for every pair. The two costs below are the smallest symmetric score range and the smallest worst-case variance under this unbiasedness condition. See the [model](model.md), [circuit](ideal-measurement.md), and [PPT simulation theorem](converse.md).
+Alice and Bob each receive one unknown density operator, $`\rho`$ and $`\sigma`$, with local dimension $`d\ge2`$. They share a maximally entangled pair of Schmidt rank $`1\le k\le d`$. Let $`f=\mathrm{Tr}(\rho\sigma)\in[0,1]`$. An exactly unbiased estimator must have expectation $`f`$ for every pair. The two costs below are the smallest symmetric score range and the smallest worst-case variance under this unbiasedness condition. See the [model](model.md), [circuit](ideal-measurement.md), and [PPT simulation theorem](converse.md).
 
 Both optima can be attained by scoring the three records of the same circuit. The two cost functions generally call for different scores.
 
@@ -8,7 +8,7 @@ Both optima can be attained by scoring the three records of the same circuit. Th
 
 The optimal symmetric range is $`[-d/k,d/k]`$, with the same bound for the larger class of PPT measurements. Keep the circuit's symmetric and antisymmetric labels. For a mismatch, label it symmetric with probability $`(d-1)/(2d)`$ and antisymmetric otherwise. The resulting symmetric label has probability
 ```math
-\Pr(+\mid f)=\frac12\left(1+\frac{k}{d}f\right).
+\mathrm{Pr}(+\mid f)=\frac12\left(1+\frac{k}{d}f\right).
 ```
 Scores $`\pm d/k`$ then give expectation $`f`$.
 

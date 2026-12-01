@@ -46,7 +46,7 @@ The project turns that bound into a simulation. For each target outcome, find ho
 
 ## Use the full outcome record
 
-On independent unknown inputs $`\rho,\sigma`$, a common-unitary twirl leaves $`f=\operatorname{Tr}(\rho\sigma)`$ invariant. The resulting Werner sector weights are $`(1+f)/2`$ and $`(1-f)/2`$. The three outcomes define a one-parameter family with probabilities affine in $`f`$. An unbiased estimator can treat all three records separately because the inconclusive outcome also carries information about the overlap.
+On independent unknown inputs $`\rho,\sigma`$, a common-unitary twirl leaves $`f=\mathrm{Tr}(\rho\sigma)`$ invariant. The resulting Werner sector weights are $`(1+f)/2`$ and $`(1-f)/2`$. The three outcomes define a one-parameter family with probabilities affine in $`f`$. An unbiased estimator can treat all three records separately because the inconclusive outcome also carries information about the overlap.
 
 The exact minimum bound on the absolute score is $`d/k`$. To minimize worst-case variance, the project chooses a score that attains the reciprocal Fisher information at a least informative overlap and remains unbiased for all overlaps. These objectives give different rules for processing the same measurement. [Estimation proof](../science/estimation.md)
 
