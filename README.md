@@ -25,6 +25,8 @@ Classical postprocessing of these three outcomes reproduces the outcome distribu
 
 No quantum system travels between the labs. Count all input pairs, including inconclusive trials. For the Werner inputs the windows can be fixed. To measure the overlap of two independently prepared states, first apply a common random basis from an exact unitary 2-design. Keeping the inconclusive outcome gives an exactly unbiased estimator with optimal worst-case single-pair variance between $`d/k`$ and $`2d/k`$.
 
+A noisy shared pair changes which conclusions can be made without error. With qutrit inputs and a noisy Bell pair of isotropic fidelity $`3/4`$, the largest probability of unambiguously reporting the symmetric sector is $`1/2`$ for one-way local protocols and $`5/8`$ for PPT measurements.
+
 ## Read the science
 
 - [Model and resources](science/model.md) defines the input family and what the two laboratories can use.
