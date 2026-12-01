@@ -8,6 +8,7 @@
 - [Universal outcome simulation](science/converse.md)
 - [Unbiased range and variance](science/estimation.md)
 - [Noisy shared resources](science/noisy-resource.md)
+- [Assisted prediction under hidden refreshes](science/drift-prediction.md)
 - [Related work](references/RELATED_WORK.md)
 - [Watrous bridge](learning/WATROUS_BRIDGE.md)
 - [30 milestones](learning/MILESTONES.md)

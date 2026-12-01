@@ -34,6 +34,7 @@ A noisy shared pair changes which conclusions can be made without error. With qu
 - [The PPT converse](science/converse.md) turns an operator bound into an explicit classical simulation.
 - [Overlap estimation](science/estimation.md) gives the optimal unbiased range and variance from one pair of inputs.
 - [Noisy shared pairs](science/noisy-resource.md) analyzes what persists for nonideal resources and where the one-way protocol and the PPT relaxation differ.
+- [Two past qutrits and one prediction specimen](science/drift-prediction.md) applies the one-Bell comparison to [Quantum-Learning-Under-Drift](https://github.com/GoGoKo699/Quantum-Learning-Under-Drift/blob/main/science/assisted_qutrit_prediction.md).
 - [Related work](references/RELATED_WORK.md) credits the compressed SWAP construction and compares the scope of the different measurements.
 
 ## Learn and reproduce

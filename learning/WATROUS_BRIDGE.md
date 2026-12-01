@@ -54,4 +54,8 @@ The exact minimum bound on the absolute score is $`d/k`$. To minimize worst-case
 
 The contrast argument also bounds an arbitrary shared state $`\omega`$ using $`\|\omega^\Gamma\|_1`$. The perfect sign argument relies on ideal teleportation. With a full-rank entangled isotropic resource, the project compares one-way local measurement with the PPT benchmark for unambiguous symmetric detection. For the qutrit example with resource fidelity $`F=3/4`$, the one-way conclusive optimum is $`1/2`$ and the PPT optimum is $`5/8`$ under the same zero-false-positive constraint. [Noisy-resource proof](../science/noisy-resource.md)
 
+## Predict with two past specimens
+
+Use Watrous §3.1.1 to turn each compressed signal-minus-background contrast into a decision. Sections 7.1–7.2 organize the two past registers into symmetric and antisymmetric sectors and give the Haar moments through order three. Section 6.3.1 then lets Alice transfer a two-dimensional residual system to Bob with one Bell pair. Compare this with the one-pair circuit above. Alice's sector outcome comes from her two past specimens and can serve as the earlier prediction before Bob receives the current specimen. [Chapter 3](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) · [Three-specimen application](../science/drift-prediction.md)
+
 Use the [30-milestone map](MILESTONES.md) to trace these steps from the background objects to the full measurement frontier.
