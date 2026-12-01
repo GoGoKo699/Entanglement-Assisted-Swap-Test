@@ -1,0 +1,16 @@
+# Entanglement-Assisted SWAP Test
+
+> An exact one-pair experiment for Werner inputs and distributed overlap estimation with one shared pair of bounded Schmidt rank.
+
+- [Overview](README.md)
+- [Model and resources](science/model.md)
+- [Cyclic window protocol](science/ideal-measurement.md)
+- [Universal outcome simulation](science/converse.md)
+- [Unbiased range and variance](science/estimation.md)
+- [Noisy shared resources](science/noisy-resource.md)
+- [Related work](references/RELATED_WORK.md)
+- [Watrous bridge](learning/WATROUS_BRIDGE.md)
+- [30 milestones](learning/MILESTONES.md)
+- [Finite verification](verification/README.md)
+
+For the main theorem, read the model, protocol, and converse in that order. The three outcomes describe a statistical experiment on Werner inputs. A common unitary twirl is used to apply the experiment to arbitrary independent product states. Every inconclusive trial is charged. A converse for this single-pair experiment does not bound unrestricted collective protocols on many pairs. In the noisy model the implementable one-way protocols and the PPT relaxation can differ.
