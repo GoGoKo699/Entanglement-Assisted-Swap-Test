@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     env:
-      CAPTURE_REVISION: 30733762e0a037936bd6a06c9e331e36863afcda
+      CAPTURE_REVISION: 53728759687b4f4f66e6f709610d15715e523a0d
       FULL_CAPTURE: 'true'
     steps:
       - name: Check out the reviewed validation helpers
@@ -55,23 +55,24 @@ jobs:
         if: env.FULL_CAPTURE == 'true'
         run: |
           export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
-          node verification/hosted_math/capture_hosted_math.cjs \
-            --root "$GITHUB_WORKSPACE/checked-source" \
-            --repository "$GITHUB_REPOSITORY" \
-            --revision "$CAPTURE_REVISION" \
-            --output "$RUNNER_TEMP/hosted-evidence/full-first" || {
+          resume=()
+          for attempt in 1 2 3 4 5; do
+            output="$RUNNER_TEMP/hosted-evidence/full-$attempt"
+            if node verification/hosted_math/capture_hosted_math.cjs \
+              --root "$GITHUB_WORKSPACE/checked-source" \
+              --repository "$GITHUB_REPOSITORY" \
+              --revision "$CAPTURE_REVISION" \
+              --output "$output" "${resume[@]}"; then
+              exit 0
+            else
               status=$?
-              report="$RUNNER_TEMP/hosted-evidence/full-first/hosted-report.json"
-              if test ! -f "$report" || ! grep -Eq 'HTTP (502|503|504)' "$report"; then
-                exit "$status"
-              fi
-              node verification/hosted_math/capture_hosted_math.cjs \
-                --root "$GITHUB_WORKSPACE/checked-source" \
-                --repository "$GITHUB_REPOSITORY" \
-                --revision "$CAPTURE_REVISION" \
-                --resume-from "$RUNNER_TEMP/hosted-evidence/full-first" \
-                --output "$RUNNER_TEMP/hosted-evidence/full-resumed"
-            }
+            fi
+            if ! python3 -c 'import json,re,sys; failures=json.load(open(sys.argv[1]))["failures"]; sys.exit(0 if failures and all(f["category"]=="transport_failure" and re.search(r"HTTP (502|503|504)", f["reason"]) for f in failures) else 1)' "$output/capture-state.json"; then
+              exit "$status"
+            fi
+            resume=(--resume-from "$output")
+          done
+          exit "$status"
       - name: Retain the reports and actual page captures
         if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
